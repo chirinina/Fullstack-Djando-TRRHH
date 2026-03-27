@@ -4,7 +4,7 @@ Telfono: 71014010
 
 1. Roles de Seguridad (Granularidad Activa)**
    - **Administrador:** Acceso completo para editar, revisar permisos, medir métricas globales y analizar salarios.
-   - ** Trabajador:** Acceso propio. ¡Puede consultar su información, registrar su asistencia y pedir permisos (vacaciones/licencias)!
+   - **Trabajador:** Acceso propio. ¡Puede consultar su información, registrar su asistencia y pedir permisos (vacaciones/licencias)!
    - **Visualizador:** El ojo que todo lo ve (solo lectura) diseñado perfectamente para Auditores externos o miembros directivos que deben consultar KPIS organizacionales en tiempo real sin riesgo a modificar la Data.
 
 2. **⏱ Asistencia Biométrica-Virtual (Tolerancia Cero - Estricta)**
@@ -17,13 +17,9 @@ Telfono: 71014010
 3. **Tablero de Métricas HR (KPIs Avanzados en Tiempo Real)**
    - Conoce empleados bajo salario tope.
    - Monitorea al instante el registro masivo diario de asistencias y licencias por aprobar.
-   
-4. **UI/UX Premium - Autodocumentada mediante DRF-YASG**
-   - No más APIs aburridas. Esta interfaz de Swagger es limpia, estandarizada y descrita a nivel exquisito.
-
 ---
 
-## 💻 Guía de Instalación Rápida "Plug & Play"
+## Guía de Instalación Rápida "Plug & Play"
 
 Configura y admira el poder de este software en solo 3 minutos:
 
