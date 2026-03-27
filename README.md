@@ -3,7 +3,7 @@
 
 
 
-1. ** Jerarquía de Roles de Seguridad (Granularidad Activa)**
+1. Roles de Seguridad (Granularidad Activa)**
    - **Administrador:** Acceso completo para editar, revisar permisos, medir métricas globales y analizar salarios.
    - ** Trabajador:** Acceso propio. ¡Puede consultar su información, registrar su asistencia y pedir permisos (vacaciones/licencias)!
    - **Visualizador:** El ojo que todo lo ve (solo lectura) diseñado perfectamente para Auditores externos o miembros directivos que deben consultar KPIS organizacionales en tiempo real sin riesgo a modificar la Data.
