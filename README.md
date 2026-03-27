@@ -1,7 +1,6 @@
 # Control de Asistencia al personaal de Trabajo
-
-
-
+Autor: Efrain Chiri
+Telfono: 71014010
 
 1. Roles de Seguridad (Granularidad Activa)**
    - **Administrador:** Acceso completo para editar, revisar permisos, medir métricas globales y analizar salarios.
@@ -65,6 +64,5 @@ Disfruta del espectáculo en la siguiente ruta radiante:
 | **Ojo Auditor** | `visualizador_test`| `viewpassword123` | **Visualizador** (Solo Lectura - SAFE) |
 
 ### *¡Creado para dominar la gestión empresarial en este 2026!
-Autor: Efrain Chiri
-*Modulo 5*
+
 
